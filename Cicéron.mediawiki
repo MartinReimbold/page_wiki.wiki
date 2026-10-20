@@ -38,21 +38,17 @@ Il fuit par la mer mais des vents contraire l'oblige à débarquer à Circeii.Il
 
 === Traités de rhétorique ===
 
-86 : De inventione (5)
-55 : De Oratore (5)
-46 :
-# Brutus sive dialogus de claris oratoribus (5)
-# De optimo genere oratorum (5)
-# Orator ad Brutum (5)
-# De partitionibus oratoriae (5)
-44 : Topica (5)
+# 86 : De inventione (5)
+# 55 : De Oratore (5)
+# 46 : Brutus sive dialogus de claris oratoribus (5)
+# 44 : Topica (5)
 
 === Plaidoiries et discours ===
 
-81 : Pro Quinctio (5)
-70 : In Verrem (5)
-55 : In Pisonem (5)
-44 : Philippiques (5)
+# 81 : Pro Quinctio (5)
+# 70 : In Verrem (5)
+# 55 : In Pisonem (5)
+# 44 : Philippiques (5)
 
 
 == Bibliographie: ==
